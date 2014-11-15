@@ -4,20 +4,20 @@
 
 1. Clone this repository to your own Github using the fork button at the top-right corner of the Github page. This will create a read-write repository for you. The main NewSources repo is read-only, so your own read-write copy will be your editing stage.
 
-[[wiki/fork.png]]
+[[/wiki/fork.png]]
 
 ## 2. Clone your new repo
 
 Clone the repository on your local machine using git commandline or Github for Windows/Mac.
 
-[[wiki/clone.png]]
+[[/wiki/clone.png]]
 
 ## 3. Make a feature branch
 
 1. Using the shell, use git checkout -b my-feature
 2. Using Github for Mac or Windows, press the new-branch button.
 
-[[wiki/branch.png]]
+[[/wiki/branch.png]]
 
 ## 3. Edit
 
@@ -39,15 +39,15 @@ For example when adding a Hunter class:
 4. These commits together form a nice Pull Request with title "Add Hunter to ACG".
 
 
-[[wiki/commit.png]]
+[[/wiki/commit.png]]
  
 
 ## 5. Create a Pull Request
 
 Go to your own Github page for your own NewSources repository. You'll see that you've recently pushed branches. Press the big green button and write a description for your changes. Please be verbose. It helps to review your changes. When you are done describing your changes, press "Create pull request".
 
-[[wiki/pr.png]]
-[[wiki/pr2.png]]
+[[/wiki/pr.png]]
+[[/wiki/pr2.png]]
 
 ## 6. Go to step 3. and create a new feature
 
