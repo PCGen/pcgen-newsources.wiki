@@ -19,11 +19,11 @@ Clone the repository on your local machine using git commandline or Github for W
 
 ![](https://github.com/PCGen/NewSources/blob/master/wiki/branch.png)
 
-## 3. Edit
+## 4. Edit
 
 Go forth and edit the files. Make the changes you'd want.
 
-## 4. Commit to you branch
+## 5. Commit to you branch
 
 Use the command-line to commit or use Github for Windows/Mac. Some rules for orderly merges:
 
@@ -42,14 +42,14 @@ For example when adding a Hunter class:
 ![](https://github.com/PCGen/NewSources/blob/master/wiki/commit.png)
  
 
-## 5. Create a Pull Request
+## 6. Create a Pull Request
 
 Go to your own Github page for your own NewSources repository. You'll see that you've recently pushed branches. Press the big green button and write a description for your changes. Please be verbose. It helps to review your changes. When you are done describing your changes, press "Create pull request".
 
 ![](https://github.com/PCGen/NewSources/blob/master/wiki/pr.png)
 ![](https://github.com/PCGen/NewSources/blob/master/wiki/pr2.png)
 
-## 6. Go to step 3. and create a new feature
+## 7. Go to step 3. and create a new feature
 
 So you're all done! Go back to step 3. to add a new feature.
 
